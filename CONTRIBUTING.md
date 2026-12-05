@@ -18,7 +18,7 @@ Commits follow [Conventional Commits](https://www.conventionalcommits.org): `fea
 
 ## Licences
 
-Your contribution is licensed under the repo's licence. Repos that are all rights reserved, like the website and brand, can't take outside pull requests: open an issue instead. The `*-pack` repos are published by CI from private repos, so pull requests there would be overwritten.
+Your contribution is licensed under the repo's licence. Repos that are all rights reserved, like the website and brand, can't take outside pull requests: open an issue instead.
 
 ## Dependencies
 
