@@ -28,7 +28,6 @@ Include the repo, the version or commit, steps to reproduce, and the impact.
 | [website](https://github.com/xena-studios/website) | [xenastudios.co](https://xenastudios.co): its pages, headers and redirects |
 | [brand](https://github.com/xena-studios/brand) | The scripts that build and sync the brand assets, and [brand.xenastudios.co](https://brand.xenastudios.co) |
 | [.github](https://github.com/xena-studios/.github) | The shared Renovate settings and the org's workflows |
-| [orderup-pack](https://github.com/xena-studios/orderup-pack) | The published resource pack |
 
 Out of scope: archived repos, problems in services we build on (GitHub, Cloudflare, Modrinth, Paper) unless we make them reachable, volume-only denial of service, scanner output without a demonstrated impact, and social engineering or physical attacks.
 
