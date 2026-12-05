@@ -1,19 +1,6 @@
 ![Xena Studios. Game servers, and the tools to run them.](https://cdn.jsdelivr.net/gh/xena-studios/brand@1/social/x-header.png)
 
-We build tools for running game servers on your own hardware, the Minecraft plugins that run on them, and Minecraft servers of our own. The tools and plugins are open source.
-
-## Raptor
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/xena-studios/brand@1/raptor/logo-dark.png">
-  <img src="https://cdn.jsdelivr.net/gh/xena-studios/brand@1/raptor/logo-light.png" alt="Raptor" height="48">
-</picture>
-
-**Your machine. Every game.**
-
-Run one install command on any Linux box you own or rent, then pick from 350+ games and apps and manage them from the web, with no panel to host. Plugins, mods, modpacks, the Steam Workshop, encrypted backups and databases are built in, and Pterodactyl eggs work as they are.
-
-[Website](https://raptorpanel.net) · [Docs](https://docs.raptorpanel.net) · [Source](https://github.com/xena-studios/raptor) · AGPL-3.0
+We build Minecraft plugins, free tools for running a Minecraft server, and Minecraft servers of our own. The plugins and tools are open source.
 
 ## NeoSkript
 
@@ -26,7 +13,7 @@ Run one install command on any Linux box you own or rent, then pick from 350+ ga
 
 A fast, modern drop-in replacement for Skript. Your `.sk` scripts run unchanged, only faster, on Paper and Folia. In public beta.
 
-[Website](https://neoskript.dev) · [Docs](https://neoskript.dev/docs) · [Modrinth](https://modrinth.com/plugin/neoskript) · [Source](https://github.com/xena-studios/neoskript) · GPL-3.0-only
+[Website](https://neoskript.dev) · [Docs](https://neoskript.dev/docs) · [Modrinth](https://modrinth.com/plugin/neoskript) · [Source](https://github.com/xena-studios/plugins/tree/main/neoskript) · GPL-3.0-only
 
 ## Tools
 
@@ -35,15 +22,6 @@ A fast, modern drop-in replacement for Skript. Your `.sk` scripts run unchanged,
 Free web tools for server owners: gradient text, a MiniMessage, legacy and JSON converter, an MOTD generator, server icons, startup flags, a log and crash analyzer, Java and Bedrock server status, and player lookup. Everything that can runs in your browser, and the link keeps your settings.
 
 [Website](https://tools.xenastudios.co) · [Source](https://github.com/xena-studios/tools) · AGPL-3.0
-
-## Servers
-
-Our own Minecraft servers, on Java and Bedrock. Both are in development.
-
-| | Server | | |
-|---|---|---|---|
-| <img src="https://cdn.jsdelivr.net/gh/xena-studios/brand@1/mostwanted/icon.png" width="40" alt=""> | **MostWanted** | Cops vs. prisoners on Java & Bedrock. | [Website](https://mostwantedmc.com) |
-| <img src="https://cdn.jsdelivr.net/gh/xena-studios/brand@1/airfields/icon.png" width="40" alt=""> | **Airfields** | Sky-mining PvP on Java & Bedrock. | [Website](https://airfieldsmc.com) |
 
 ## Plugins
 
