@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping out. This guide covers every Xena Studios repo without its own. [Raptor](https://github.com/xena-studios/raptor/blob/main/CONTRIBUTING.md) and the [plugins](https://github.com/xena-studios/plugins/blob/main/CONTRIBUTING.md) have their own. MostWanted and Airfields are private, team-only repos; players report problems at [mostwantedmc.com/support](https://mostwantedmc.com/support) and [airfieldsmc.com/support](https://airfieldsmc.com/support).
+Thanks for helping out. This guide covers every Xena Studios repo without its own. The [plugins](https://github.com/xena-studios/plugins/blob/main/CONTRIBUTING.md) have their own. Our Minecraft servers are private, team-only repos.
 
 Everyone follows the [code of conduct](https://github.com/xena-studios/.github/blob/main/CODE_OF_CONDUCT.md). Security problems go to the [security policy](https://github.com/xena-studios/.github/blob/main/SECURITY.md), never a public issue.
 
