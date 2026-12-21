@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/xena-studios/brand/main/social/x-header.png" alt="XENA STUDIOS over the Ion Blue planet horizon">
 
-Xena Studios makes open-source software for running game servers on computers you own.
+Xena Studios makes tools for hosting and playing games.
 
 ## Raptr
 

@@ -5,6 +5,11 @@ All notable changes are listed here, newest first, following
 
 ## [Unreleased]
 
+### Changed
+
+- **The profile's first line** follows the studio's tagline: "Xena Studios makes tools for
+  hosting and playing games."
+
 ### Added
 - **The organisation profile**, after the 2026-12-12 reset: the studio and Raptr, with the
   header from the brand repository and Raptr's logo from its press kit.
