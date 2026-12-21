@@ -33,6 +33,12 @@ jobs:
         with:
           node-version: "24"
       - run: node scripts/check.mjs --online
+      # Every repository's Renovate extends this file: a syntax error would stop them all.
+      - name: The Renovate settings parse
+        run: |
+          for f in renovate-config.json renovate.json; do
+            node -e 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"))' "$f" || { echo "::error::$f isn't valid JSON"; exit 1; }
+          done
 
   shellcheck:
     name: shellcheck

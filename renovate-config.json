@@ -1,0 +1,32 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Xena Studios' shared Renovate settings, the ones Raptr set: a version opens a PR only once it's 14 days old (the two-week rule, CONTRIBUTING.md); security fixes come at once, labelled security-fix; updates come Monday mornings, GitHub Actions once a month, pinned to commit SHAs. A repository uses them with \"extends\": [\"local>xena-studios/.github:renovate-config\"] and adds only its own rules.",
+  "extends": [
+    "config:recommended",
+    "helpers:pinGitHubActionDigests",
+    ":semanticCommitTypeAll(build)",
+    ":semanticCommitScope(deps)"
+  ],
+  "timezone": "Etc/UTC",
+  "schedule": ["before 6am on monday"],
+  "labels": ["dependencies"],
+  "minimumReleaseAge": "14 days",
+  "internalChecksFilter": "strict",
+  "prConcurrentLimit": 8,
+  "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": {
+    "description": "A security fix doesn't wait: no age rule, no schedule, and the security-fix label tells CI's lock-age check to warn instead of fail.",
+    "enabled": true,
+    "labels": ["dependencies", "security-fix"],
+    "minimumReleaseAge": null,
+    "schedule": ["at any time"]
+  },
+  "packageRules": [
+    {
+      "description": "GitHub Actions together, once a month: they rarely matter and every update reruns CI.",
+      "matchManagers": ["github-actions"],
+      "groupName": "GitHub Actions",
+      "schedule": ["before 6am on the first day of the month"]
+    }
+  ]
+}

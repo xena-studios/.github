@@ -11,6 +11,7 @@ every repository without its own uses.
 | The profile page | [profile/README.md](profile/README.md) |
 | Default community files | [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [SUPPORT.md](SUPPORT.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) |
 | Default issue and pull request templates | [.github/ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE/), [.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md) |
+| The studio's Renovate settings, which every repository extends | [renovate-config.json](renovate-config.json) |
 
 The images aren't copied here: the profile links the
 [brand repository](https://github.com/xena-studios/brand) and each product's own press
@@ -21,7 +22,8 @@ kit, so they follow any change there. A product goes on the profile once it's pu
 `main` takes changes only through pull requests, squash-merged once the checks pass, as in
 the other repositories: [CONTRIBUTING.md](CONTRIBUTING.md) has the commit style and the
 sign-off. A change here reaches every repository without its own files, so keep the
-defaults general.
+defaults general. A mistake in `renovate-config.json` stops Renovate in every repository, so
+CI parses it on every pull request.
 
 ```sh
 node scripts/check.mjs            # every local link and file is there
