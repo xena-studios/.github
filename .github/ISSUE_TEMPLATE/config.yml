@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security issues
+    url: https://github.com/xena-studios/.github/blob/main/SECURITY.md
+    about: Please report vulnerabilities privately, not in an issue.
+  - name: Anything else
+    url: mailto:contact@xenastudios.co
+    about: Email the studio.
