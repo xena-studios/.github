@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/xena-studios/brand/main/github/dotgithub-banner.png" alt="XENA STUDIOS over the Ion Blue planet horizon">
+<img src="https://raw.githubusercontent.com/xena-studios/brand/main/github/dotgithub-banner.png" alt="XENA STUDIOS // GITHUB: Xena Studios. Tools for hosting and playing games.">
 
 # Xena Studios on GitHub
 
@@ -15,7 +15,8 @@ every repository without its own uses.
 
 The images aren't copied here: the profile links the
 [brand repository](https://github.com/xena-studios/brand) and each product's own press
-kit, so they follow any change there. A product goes on the profile once it's public.
+kit, so they follow any change there. A product gets its own section once it's out; until
+then it's listed under "In the works", as on xenastudios.co.
 
 ## Changes
 

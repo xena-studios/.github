@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/xena-studios/brand/main/social/x-header.png" alt="XENA STUDIOS over the Ion Blue planet horizon">
+<img src="https://raw.githubusercontent.com/xena-studios/brand/main/social/x-header.png" alt="XENA STUDIOS: Tools for hosting and playing games.">
 
 Xena Studios makes tools for hosting and playing games.
 
@@ -14,6 +14,11 @@ games, with mods, backups and sharing online built in, and control from the AI t
 already use. For macOS, Windows and Linux.
 
 [Website](https://raptr.dev) · [Docs](https://raptr.dev/docs) · [Source](https://github.com/xena-studios/raptr) · AGPL-3.0
+
+## In the works
+
+- **A Minecraft client**: a launcher and in-game client. Its name isn't final, and it isn't released yet.
+- **EffectDupe**: a Minecraft server.
 
 ## Contact
 

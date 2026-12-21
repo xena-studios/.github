@@ -5,19 +5,19 @@ All notable changes are listed here, newest first, following
 
 ## [Unreleased]
 
+### Changed
+
+- **The profile** lists what's in the works (the Minecraft client and EffectDupe), as
+  xenastudios.co does, and the images' alt text says what they say.
+- **The profile's first line** follows the studio's tagline: "Xena Studios makes tools for
+  hosting and playing games."
+
 ### Added
 
 - **The studio's Renovate settings** (`renovate-config.json`), as Raptr set them: the
   two-week rule, security fixes at once, Monday updates, Actions monthly and pinned. Every
   repository extends them (`local>xena-studios/.github:renovate-config`); EffectDupe
   already did, and was left without them after the 2026-12-12 reset.
-
-### Changed
-
-- **The profile's first line** follows the studio's tagline: "Xena Studios makes tools for
-  hosting and playing games."
-
-### Added
 - **The organisation profile**, after the 2026-12-12 reset: the studio and Raptr, with the
   header from the brand repository and Raptr's logo from its press kit.
 - **Default community files** for repositories without their own: contributing (Conventional
