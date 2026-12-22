@@ -18,7 +18,6 @@ already use. For macOS, Windows and Linux.
 ## In the works
 
 - **A Minecraft client**: a launcher and in-game client. Its name isn't final, and it isn't released yet.
-- **EffectDupe**: a Minecraft server.
 
 ## Contact
 

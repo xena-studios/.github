@@ -5,6 +5,10 @@ All notable changes are listed here, newest first, following
 
 ## [Unreleased]
 
+### Removed
+
+- **EffectDupe** is off the profile: it's no longer in development.
+
 ### Changed
 
 - **The profile** lists what's in the works (the Minecraft client and EffectDupe), as
