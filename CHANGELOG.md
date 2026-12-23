@@ -9,6 +9,10 @@ All notable changes are listed here, newest first, following
 
 - **EffectDupe** is off the profile: it's no longer in development.
 
+### Fixed
+
+- **The sign-off check** fails when it can't read the pull request's commits; it used to pass.
+
 ### Changed
 
 - **InfusionMC**, the studio's Minecraft survival server, is on the profile under "In the works", and
