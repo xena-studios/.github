@@ -13,7 +13,7 @@ A free app for hosting game servers on your own computer: Minecraft and hundreds
 games, with mods, backups and sharing online built in, and control from the AI tools you
 already use. For macOS, Windows and Linux.
 
-[Website](https://raptr.dev) · [Docs](https://raptr.dev/docs) · [Source](https://github.com/xena-studios/raptr) · AGPL-3.0
+[Website](https://raptr.dev) · [Download](https://raptr.dev/download/) · [Docs](https://raptr.dev/docs/) · [Raptr Cloud](https://cloud.raptr.dev) · [Source](https://github.com/xena-studios/raptr) · AGPL-3.0
 
 ## In the works
 
@@ -27,7 +27,14 @@ already use. For macOS, Windows and Linux.
 An open-source Minecraft launcher and client: it plays every version, with its own mods for
 1.7.10 and newer. It isn't released yet.
 
-[Source](https://github.com/xena-studios/swoop) · AGPL-3.0
+[Website](https://swoopclient.com) · [Docs](https://swoopclient.com/docs/) · [Source](https://github.com/xena-studios/swoop) · AGPL-3.0
+
+### InfusionMC
+
+A Minecraft survival server with an economy and effects you can win, sell and lose. It isn't
+open yet, and neither is its website.
+
+[Website](https://infusionmc.net)
 
 ## Contact
 

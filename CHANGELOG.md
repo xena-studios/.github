@@ -11,6 +11,10 @@ All notable changes are listed here, newest first, following
 
 ### Changed
 
+- **InfusionMC**, the studio's Minecraft survival server, is on the profile under "In the works", and
+  every product links its website: Raptr's download page and Raptr Cloud, and Swoop's site and
+  docs, are new. InfusionMC's site isn't up yet, so the link check lists it as such instead of
+  failing. Support and security say where to write about InfusionMC.
 - **Swoop**, the studio's Minecraft client, is on the profile with its logo and source, still
   under "In the works" as it isn't released yet. Support and security name it too.
 - **The profile** lists what's in the works (the Minecraft client and EffectDupe), as

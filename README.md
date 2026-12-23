@@ -16,7 +16,7 @@ every repository without its own uses.
 The images aren't copied here: the profile links the
 [brand repository](https://github.com/xena-studios/brand) and each product's own press
 kit, so they follow any change there. A product gets its own section once it's out; until
-then it's listed under "In the works", as on xenastudios.co.
+then it's listed under "In the works".
 
 ## Changes
 
@@ -30,6 +30,9 @@ CI parses it on every pull request.
 node scripts/check.mjs            # every local link and file is there
 node scripts/check.mjs --online   # and every image and page linked from outside answers
 ```
+
+A site we link before it's up goes in `notUpYet` in [scripts/check.mjs](scripts/check.mjs), so
+it doesn't fail the check; take it out once the site answers.
 
 ## Licence
 
