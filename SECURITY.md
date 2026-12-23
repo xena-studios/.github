@@ -8,7 +8,8 @@ request. Either:
 - email [contact@xenastudios.co](mailto:contact@xenastudios.co).
 
 A repository's own SECURITY.md, where it has one, says more: [Raptr's](https://github.com/xena-studios/raptr/blob/main/SECURITY.md)
-lists what it supports and what it treats as high priority.
+and [Swoop's](https://github.com/xena-studios/swoop/blob/main/SECURITY.md) list what they
+support and what they treat as high priority.
 
 Include what you found, how to reproduce it, and the version. We acknowledge reports within
 3 days, keep you updated at least every two weeks, and aim to release a fix within 90

@@ -11,6 +11,8 @@ All notable changes are listed here, newest first, following
 
 ### Changed
 
+- **Swoop**, the studio's Minecraft client, is on the profile with its logo and source, still
+  under "In the works" as it isn't released yet. Support and security name it too.
 - **The profile** lists what's in the works (the Minecraft client and EffectDupe), as
   xenastudios.co does, and the images' alt text says what they say.
 - **The profile's first line** follows the studio's tagline: "Xena Studios makes tools for

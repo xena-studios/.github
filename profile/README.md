@@ -17,7 +17,17 @@ already use. For macOS, Windows and Linux.
 
 ## In the works
 
-- **A Minecraft client**: a launcher and in-game client. Its name isn't final, and it isn't released yet.
+### Swoop
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xena-studios/swoop/main/assets/brand/press/png/swoop-logo-on-dark-2048.png">
+  <img src="https://raw.githubusercontent.com/xena-studios/swoop/main/assets/brand/press/png/swoop-logo-on-light-2048.png" alt="Swoop" height="40">
+</picture>
+
+An open-source Minecraft launcher and client: it plays every version, with its own mods for
+1.7.10 and newer. It isn't released yet.
+
+[Source](https://github.com/xena-studios/swoop) · AGPL-3.0
 
 ## Contact
 

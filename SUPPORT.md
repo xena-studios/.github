@@ -1,7 +1,7 @@
 # Getting help
 
-- **Something broken or an idea:** open an issue in the repository concerned. Raptr has
-  [Discussions](https://github.com/xena-studios/raptr/discussions) for questions.
+- **Something broken or an idea:** open an issue in the repository concerned. [Raptr](https://github.com/xena-studios/raptr/discussions) and
+  [Swoop](https://github.com/xena-studios/swoop/discussions) have Discussions for questions.
 - **A security problem:** report it privately, as [SECURITY.md](SECURITY.md) explains.
 - **Using our logos:** the [brand repository](https://github.com/xena-studios/brand) has
   them and the rules.
