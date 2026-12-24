@@ -19,7 +19,8 @@ for sha in $commits; do
       continue
       ;;
   esac
-  if ! git show -s --format='%B' "$sha" | grep -qxF "Signed-off-by: $author"; then
+  # Not a pipe: grep -q stops at the match, and pipefail would then fail a long signed message.
+  if ! grep -qxF "Signed-off-by: $author" <<< "$(git show -s --format='%B' "$sha")"; then
     echo "missing sign-off: $(git show -s --format='%h %s' "$sha") (expected: Signed-off-by: $author)"
     fail=1
   fi
