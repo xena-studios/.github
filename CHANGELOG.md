@@ -7,18 +7,18 @@ All notable changes are listed here, newest first, following
 
 ### Removed
 
+- **InfusionMC** is off the profile, support and security: it's no longer in development.
 - **EffectDupe** is off the profile: it's no longer in development.
 
 ### Fixed
 
 - **The sign-off check** fails when it can't read the pull request's commits; it used to pass.
+  It no longer risks failing a signed commit with a long message.
 
 ### Changed
 
-- **InfusionMC**, the studio's Minecraft survival server, is on the profile under "In the works", and
-  every product links its website: Raptr's download page and Raptr Cloud, and Swoop's site and
-  docs, are new. InfusionMC's site isn't up yet, so the link check lists it as such instead of
-  failing. Support and security say where to write about InfusionMC.
+- **Every product links its website** on the profile: Raptr's download page and Raptr Cloud, and
+  Swoop's site and docs, are new.
 - **Swoop**, the studio's Minecraft client, is on the profile with its logo and source, still
   under "In the works" as it isn't released yet. Support and security name it too.
 - **The profile** lists what's in the works (the Minecraft client and EffectDupe), as

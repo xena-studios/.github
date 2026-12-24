@@ -29,13 +29,6 @@ An open-source Minecraft launcher and client: it plays every version, with its o
 
 [Website](https://swoopclient.com) · [Docs](https://swoopclient.com/docs/) · [Source](https://github.com/xena-studios/swoop) · AGPL-3.0
 
-### InfusionMC
-
-A Minecraft survival server with an economy and effects you can win, sell and lose. It isn't
-open yet, and neither is its website.
-
-[Website](https://infusionmc.net)
-
 ## Contact
 
 [xenastudios.co](https://xenastudios.co) · [contact@xenastudios.co](mailto:contact@xenastudios.co) · [Brand and logos](https://github.com/xena-studios/brand)

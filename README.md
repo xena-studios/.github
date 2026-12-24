@@ -31,9 +31,6 @@ node scripts/check.mjs            # every local link and file is there
 node scripts/check.mjs --online   # and every image and page linked from outside answers
 ```
 
-A site we link before it's up goes in `notUpYet` in [scripts/check.mjs](scripts/check.mjs), so
-it doesn't fail the check; take it out once the site answers.
-
 ## Licence
 
 The profile and this README are © Xena Studios, all rights reserved ([LICENSE](LICENSE)).

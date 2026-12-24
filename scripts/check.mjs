@@ -23,10 +23,6 @@ function markdown(dir) {
   });
 }
 
-// Sites the profile links before they're up: --online names them without checking them. Take one
-// out once it answers.
-const notUpYet = new Set(["https://infusionmc.net"]);
-
 const outside = new Set();
 for (const file of markdown(root)) {
   const doc = relative(root, file);
@@ -53,7 +49,7 @@ for (const name of ["CODE_OF_CONDUCT.md", "CONTRIBUTING.md", "SECURITY.md", "SUP
 }
 
 if (online) {
-  const urls = [...outside].filter((url) => !notUpYet.has(url));
+  const urls = [...outside];
   let next = 0;
   await Promise.all(
     Array.from({ length: 6 }, async () => {
@@ -79,6 +75,4 @@ if (problems.length) {
   for (const p of problems) console.error(`✗ ${p}`);
   process.exit(1);
 }
-const skipped = [...outside].filter((url) => notUpYet.has(url));
-console.log(`ok${online ? `, ${outside.size - skipped.length} outside links answer` : ""}`);
-if (online && skipped.length) console.log(`not checked, not up yet: ${skipped.join(", ")}`);
+console.log(`ok${online ? `, ${outside.size} outside links answer` : ""}`);

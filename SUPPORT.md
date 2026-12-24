@@ -4,8 +4,6 @@
   [Swoop](https://github.com/xena-studios/swoop/discussions) have Discussions for questions.
 - **How something works:** the docs for [Raptr](https://raptr.dev/docs/) and
   [Swoop](https://swoopclient.com/docs/).
-- **InfusionMC:** its repository isn't public, so email
-  [contact@xenastudios.co](mailto:contact@xenastudios.co).
 - **A security problem:** report it privately, as [SECURITY.md](SECURITY.md) explains.
 - **Using our logos:** the [brand repository](https://github.com/xena-studios/brand) has
   them and the rules.
